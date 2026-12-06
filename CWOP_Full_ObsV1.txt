@@ -28,8 +28,8 @@ Object: 42.24233, -98.2425
   Color: 255 255 100
   Text: 14, -12, 1, "23"
   Color: 255 255 255
-  Icon: 0, 0, 306, 1, 2, "CW9774 Ewing\nT: 40.0F / D: 29.05F / RH: 65.0%\nWind: 14 G 23 mph\nUpdated: 21:20z"
-  Icon: 0, 0, 306, 1, 4, "CW9774 Ewing\nT: 40.0F / D: 29.05F / RH: 65.0%\nWind: 14 G 23 mph\nUpdated: 21:20z"
+  Icon: 0, 0, 355, 1, 2, "CW9774 Ewing\nT: 40.0F / D: 29.05F / RH: 65.0%\nWind: 13 G 23 mph\nUpdated: 21:25z"
+  Icon: 0, 0, 355, 1, 4, "CW9774 Ewing\nT: 40.0F / D: 29.05F / RH: 65.0%\nWind: 13 G 23 mph\nUpdated: 21:25z"
 End:
 
 Object: 42.73567, -99.738
@@ -50,14 +50,14 @@ Object: 42.88333, -100.54083
   Color: 255 255 255
   Text: -14, 12, 1, "41"
   Color: 255 255 255
-  Text: -14, -12, 1, "16"
+  Text: -14, -12, 1, "15"
   Color: 255 255 255
-  Text: 14, 12, 1, "36"
+  Text: 14, 12, 1, "35"
   Color: 255 255 100
-  Text: 14, -12, 1, "35"
+  Text: 14, -12, 1, "33"
   Color: 255 255 255
-  Icon: 0, 0, 336, 1, 2, "EW3958 Valentine\nT: 41.0F / D: 15.85F / RH: 36.0%\nWind: 24 G 35 mph\nUpdated: 21:20z"
-  Icon: 0, 0, 336, 1, 6, "EW3958 Valentine\nT: 41.0F / D: 15.85F / RH: 36.0%\nWind: 24 G 35 mph\nUpdated: 21:20z"
+  Icon: 0, 0, 331, 1, 2, "EW3958 Valentine\nT: 41.0F / D: 15.21F / RH: 35.0%\nWind: 24 G 33 mph\nUpdated: 21:25z"
+  Icon: 0, 0, 331, 1, 6, "EW3958 Valentine\nT: 41.0F / D: 15.21F / RH: 35.0%\nWind: 24 G 33 mph\nUpdated: 21:25z"
 End:
 
 Object: 41.20467, -100.93217
@@ -82,10 +82,10 @@ Object: 41.19017, -100.74950
   Color: 255 255 255
   Text: 14, 12, 1, "48"
   Color: 255 255 100
-  Text: 14, -12, 1, "30"
+  Text: 14, -12, 1, "23"
   Color: 255 255 255
-  Icon: 0, 0, 336, 1, 2, "EW7235 North Platte\nT: 39.0F / D: 20.77F / RH: 48.0%\nWind: 15 G 30 mph\nUpdated: 21:20z"
-  Icon: 0, 0, 336, 1, 4, "EW7235 North Platte\nT: 39.0F / D: 20.77F / RH: 48.0%\nWind: 15 G 30 mph\nUpdated: 21:20z"
+  Icon: 0, 0, 308, 1, 2, "EW7235 North Platte\nT: 39.0F / D: 20.77F / RH: 48.0%\nWind: 15 G 23 mph\nUpdated: 21:25z"
+  Icon: 0, 0, 308, 1, 4, "EW7235 North Platte\nT: 39.0F / D: 20.77F / RH: 48.0%\nWind: 15 G 23 mph\nUpdated: 21:25z"
 End:
 
 Object: 43.02333, -98.90417
