@@ -6,16 +6,16 @@ IconFile: 1, 64, 61, 32, 32, "https://raw.githubusercontent.com/marsonnen17-ui/N
 
 Object: 41.66283, -103.09667
   Color: 255 255 255
-  Text: -14, 12, 1, "9"
+  Text: -14, 12, 1, "10"
   Color: 255 255 255
-  Text: -14, -12, 1, "6"
+  Text: -14, -12, 1, "7"
   Color: 255 255 255
   Text: 14, 12, 1, "87"
   Color: 255 255 100
   Text: 14, -12, 1, "0"
   Color: 255 255 255
-  Icon: 0, 0, 289, 1, 2, "CW2360 Bridgeport\nT: 9.0F / D: 5.88F / RH: 87.0%\nWind: 0 G 0 mph\nUpdated: 11:45z"
-  Icon: 0, 0, 289, 1, 2, "CW2360 Bridgeport\nT: 9.0F / D: 5.88F / RH: 87.0%\nWind: 0 G 0 mph\nUpdated: 11:45z"
+  Icon: 0, 0, 289, 1, 2, "CW2360 Bridgeport\nT: 10.0F / D: 6.87F / RH: 87.0%\nWind: 0 G 0 mph\nUpdated: 12:00z"
+  Icon: 0, 0, 289, 1, 2, "CW2360 Bridgeport\nT: 10.0F / D: 6.87F / RH: 87.0%\nWind: 0 G 0 mph\nUpdated: 12:00z"
 End:
 
 Object: 42.24233, -98.2425
@@ -28,22 +28,22 @@ Object: 42.24233, -98.2425
   Color: 255 255 100
   Text: 14, -12, 1, "4"
   Color: 255 255 255
-  Icon: 0, 0, 190, 1, 2, "CW9774 Ewing\nT: 19.0F / D: 16.25F / RH: 89.0%\nWind: 2 G 4 mph\nUpdated: 11:55z"
-  Icon: 0, 0, 190, 1, 2, "CW9774 Ewing\nT: 19.0F / D: 16.25F / RH: 89.0%\nWind: 2 G 4 mph\nUpdated: 11:55z"
+  Icon: 0, 0, 182, 1, 2, "CW9774 Ewing\nT: 19.0F / D: 16.25F / RH: 89.0%\nWind: 3 G 4 mph\nUpdated: 12:00z"
+  Icon: 0, 0, 182, 1, 2, "CW9774 Ewing\nT: 19.0F / D: 16.25F / RH: 89.0%\nWind: 3 G 4 mph\nUpdated: 12:00z"
 End:
 
 Object: 42.73567, -99.738
   Color: 255 255 255
-  Text: -14, 12, 1, "16"
+  Text: -14, 12, 1, "15"
   Color: 255 255 255
-  Text: -14, -12, 1, "13"
+  Text: -14, -12, 1, "12"
   Color: 255 255 255
   Text: 14, 12, 1, "89"
   Color: 255 255 100
   Text: 14, -12, 1, "0"
   Color: 255 255 255
-  Icon: 0, 0, 0, 1, 2, "DW4989 Custer\nT: 16.0F / D: 13.3F / RH: 89.0%\nWind: 0 G 0 mph\nUpdated: 11:45z"
-  Icon: 0, 0, 0, 1, 2, "DW4989 Custer\nT: 16.0F / D: 13.3F / RH: 89.0%\nWind: 0 G 0 mph\nUpdated: 11:45z"
+  Icon: 0, 0, 0, 1, 2, "DW4989 Custer\nT: 15.0F / D: 12.31F / RH: 89.0%\nWind: 0 G 0 mph\nUpdated: 12:00z"
+  Icon: 0, 0, 0, 1, 2, "DW4989 Custer\nT: 15.0F / D: 12.31F / RH: 89.0%\nWind: 0 G 0 mph\nUpdated: 12:00z"
 End:
 
 Object: 42.88333, -100.54083
@@ -56,8 +56,8 @@ Object: 42.88333, -100.54083
   Color: 255 255 100
   Text: 14, -12, 1, "15"
   Color: 255 255 255
-  Icon: 0, 0, 262, 1, 2, "EW3958 Valentine\nT: 24.0F / D: 15.19F / RH: 69.0%\nWind: 7 G 15 mph\nUpdated: 11:55z"
-  Icon: 0, 0, 262, 1, 3, "EW3958 Valentine\nT: 24.0F / D: 15.19F / RH: 69.0%\nWind: 7 G 15 mph\nUpdated: 11:55z"
+  Icon: 0, 0, 264, 1, 2, "EW3958 Valentine\nT: 24.0F / D: 15.19F / RH: 69.0%\nWind: 9 G 15 mph\nUpdated: 12:00z"
+  Icon: 0, 0, 264, 1, 3, "EW3958 Valentine\nT: 24.0F / D: 15.19F / RH: 69.0%\nWind: 9 G 15 mph\nUpdated: 12:00z"
 End:
 
 Object: 41.20467, -100.93217
@@ -84,8 +84,8 @@ Object: 41.19017, -100.74950
   Color: 255 255 100
   Text: 14, -12, 1, "9"
   Color: 255 255 255
-  Icon: 0, 0, 260, 1, 2, "EW7235 North Platte\nT: 16.0F / D: 12.51F / RH: 86.0%\nWind: 6 G 9 mph\nUpdated: 11:55z"
-  Icon: 0, 0, 260, 1, 3, "EW7235 North Platte\nT: 16.0F / D: 12.51F / RH: 86.0%\nWind: 6 G 9 mph\nUpdated: 11:55z"
+  Icon: 0, 0, 258, 1, 2, "EW7235 North Platte\nT: 16.0F / D: 12.51F / RH: 86.0%\nWind: 5 G 9 mph\nUpdated: 12:00z"
+  Icon: 0, 0, 258, 1, 3, "EW7235 North Platte\nT: 16.0F / D: 12.51F / RH: 86.0%\nWind: 5 G 9 mph\nUpdated: 12:00z"
 End:
 
 Object: 43.02333, -98.90417
@@ -112,8 +112,8 @@ Object: 41.19367, -101.49433
   Color: 255 255 100
   Text: 14, -12, 1, "0"
   Color: 255 255 255
-  Icon: 0, 0, 360, 1, 2, "EW7246 Keystone\nT: 14.0F / D: 9.73F / RH: 83.0%\nWind: 0 G 0 mph\nUpdated: 11:45z"
-  Icon: 0, 0, 360, 1, 2, "EW7246 Keystone\nT: 14.0F / D: 9.73F / RH: 83.0%\nWind: 0 G 0 mph\nUpdated: 11:45z"
+  Icon: 0, 0, 360, 1, 2, "EW7246 Keystone\nT: 14.0F / D: 9.73F / RH: 83.0%\nWind: 0 G 0 mph\nUpdated: 12:00z"
+  Icon: 0, 0, 360, 1, 2, "EW7246 Keystone\nT: 14.0F / D: 9.73F / RH: 83.0%\nWind: 0 G 0 mph\nUpdated: 12:00z"
 End:
 
 Object: 41.80850, -99.76483
@@ -122,11 +122,11 @@ Object: 41.80850, -99.76483
   Color: 255 255 255
   Text: -14, -12, 1, "14"
   Color: 255 255 255
-  Text: 14, 12, 1, "79"
+  Text: 14, 12, 1, "78"
   Color: 255 255 100
-  Text: 14, -12, 1, "10"
+  Text: 14, -12, 1, "11"
   Color: 255 255 255
-  Icon: 0, 0, 221, 1, 2, "GW4507 ANSELMO\nT: 20.0F / D: 14.47F / RH: 79.0%\nWind: 5 G 10 mph\nUpdated: 11:45z"
-  Icon: 0, 0, 221, 1, 3, "GW4507 ANSELMO\nT: 20.0F / D: 14.47F / RH: 79.0%\nWind: 5 G 10 mph\nUpdated: 11:45z"
+  Icon: 0, 0, 220, 1, 2, "GW4507 ANSELMO\nT: 20.0F / D: 14.16F / RH: 78.0%\nWind: 5 G 11 mph\nUpdated: 12:00z"
+  Icon: 0, 0, 220, 1, 3, "GW4507 ANSELMO\nT: 20.0F / D: 14.16F / RH: 78.0%\nWind: 5 G 11 mph\nUpdated: 12:00z"
 End:
 
