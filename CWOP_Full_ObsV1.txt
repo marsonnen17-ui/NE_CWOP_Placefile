@@ -20,16 +20,16 @@ End:
 
 Object: 42.24233, -98.2425
   Color: 255 255 255
-  Text: -14, 12, 1, "22"
+  Text: -14, 12, 1, "23"
   Color: 255 255 255
-  Text: -14, -12, 1, "19"
+  Text: -14, -12, 1, "20"
   Color: 255 255 255
   Text: 14, 12, 1, "87"
   Color: 255 255 100
   Text: 14, -12, 1, "4"
   Color: 255 255 255
-  Icon: 0, 0, 323, 1, 2, "CW9774 Ewing\nT: 22.0F / D: 18.68F / RH: 87.0%\nWind: 1 G 4 mph\nUpdated: 13:00z"
-  Icon: 0, 0, 323, 1, 2, "CW9774 Ewing\nT: 22.0F / D: 18.68F / RH: 87.0%\nWind: 1 G 4 mph\nUpdated: 13:00z"
+  Icon: 0, 0, 295, 1, 2, "CW9774 Ewing\nT: 23.0F / D: 19.65F / RH: 87.0%\nWind: 1 G 4 mph\nUpdated: 13:05z"
+  Icon: 0, 0, 295, 1, 2, "CW9774 Ewing\nT: 23.0F / D: 19.65F / RH: 87.0%\nWind: 1 G 4 mph\nUpdated: 13:05z"
 End:
 
 Object: 42.73567, -99.738
@@ -50,14 +50,14 @@ Object: 42.88333, -100.54083
   Color: 255 255 255
   Text: -14, 12, 1, "18"
   Color: 255 255 255
-  Text: -14, -12, 1, "15"
+  Text: -14, -12, 1, "14"
   Color: 255 255 255
-  Text: 14, 12, 1, "87"
+  Text: 14, 12, 1, "85"
   Color: 255 255 100
   Text: 14, -12, 1, "4"
   Color: 255 255 255
-  Icon: 0, 0, 299, 1, 2, "EW3958 Valentine\nT: 18.0F / D: 14.74F / RH: 87.0%\nWind: 4 G 4 mph\nUpdated: 13:00z"
-  Icon: 0, 0, 299, 1, 2, "EW3958 Valentine\nT: 18.0F / D: 14.74F / RH: 87.0%\nWind: 4 G 4 mph\nUpdated: 13:00z"
+  Icon: 0, 0, 290, 1, 2, "EW3958 Valentine\nT: 18.0F / D: 14.2F / RH: 85.0%\nWind: 4 G 4 mph\nUpdated: 13:05z"
+  Icon: 0, 0, 290, 1, 2, "EW3958 Valentine\nT: 18.0F / D: 14.2F / RH: 85.0%\nWind: 4 G 4 mph\nUpdated: 13:05z"
 End:
 
 Object: 41.20467, -100.93217
