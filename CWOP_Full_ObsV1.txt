@@ -28,8 +28,8 @@ Object: 42.24233, -98.2425
   Color: 255 255 100
   Text: 14, -12, 1, "17"
   Color: 255 255 255
-  Icon: 0, 0, 327, 1, 2, "CW9774 Ewing\nT: 37.0F / D: 33.44F / RH: 87.0%\nWind: 11 G 17 mph\nUpdated: 03:15z"
-  Icon: 0, 0, 327, 1, 4, "CW9774 Ewing\nT: 37.0F / D: 33.44F / RH: 87.0%\nWind: 11 G 17 mph\nUpdated: 03:15z"
+  Icon: 0, 0, 304, 1, 2, "CW9774 Ewing\nT: 37.0F / D: 33.44F / RH: 87.0%\nWind: 11 G 17 mph\nUpdated: 03:20z"
+  Icon: 0, 0, 304, 1, 4, "CW9774 Ewing\nT: 37.0F / D: 33.44F / RH: 87.0%\nWind: 11 G 17 mph\nUpdated: 03:20z"
 End:
 
 Object: 42.73567, -99.738
@@ -50,14 +50,14 @@ Object: 42.88333, -100.54083
   Color: 255 255 255
   Text: -14, 12, 1, "35"
   Color: 255 255 255
-  Text: -14, -12, 1, "26"
+  Text: -14, -12, 1, "27"
   Color: 255 255 255
-  Text: 14, 12, 1, "71"
+  Text: 14, 12, 1, "72"
   Color: 255 255 100
-  Text: 14, -12, 1, "17"
+  Text: 14, -12, 1, "18"
   Color: 255 255 255
-  Icon: 0, 0, 325, 1, 2, "EW3958 Valentine\nT: 35.0F / D: 26.44F / RH: 71.0%\nWind: 14 G 17 mph\nUpdated: 03:15z"
-  Icon: 0, 0, 325, 1, 4, "EW3958 Valentine\nT: 35.0F / D: 26.44F / RH: 71.0%\nWind: 14 G 17 mph\nUpdated: 03:15z"
+  Icon: 0, 0, 324, 1, 2, "EW3958 Valentine\nT: 35.0F / D: 26.78F / RH: 72.0%\nWind: 14 G 18 mph\nUpdated: 03:20z"
+  Icon: 0, 0, 324, 1, 4, "EW3958 Valentine\nT: 35.0F / D: 26.78F / RH: 72.0%\nWind: 14 G 18 mph\nUpdated: 03:20z"
 End:
 
 Object: 41.20467, -100.93217
@@ -84,8 +84,8 @@ Object: 41.19017, -100.74950
   Color: 255 255 100
   Text: 14, -12, 1, "17"
   Color: 255 255 255
-  Icon: 0, 0, 300, 1, 2, "EW7235 North Platte\nT: 35.0F / D: 30.0F / RH: 82.0%\nWind: 13 G 17 mph\nUpdated: 03:15z"
-  Icon: 0, 0, 300, 1, 4, "EW7235 North Platte\nT: 35.0F / D: 30.0F / RH: 82.0%\nWind: 13 G 17 mph\nUpdated: 03:15z"
+  Icon: 0, 0, 301, 1, 2, "EW7235 North Platte\nT: 35.0F / D: 30.0F / RH: 82.0%\nWind: 12 G 17 mph\nUpdated: 03:20z"
+  Icon: 0, 0, 301, 1, 4, "EW7235 North Platte\nT: 35.0F / D: 30.0F / RH: 82.0%\nWind: 12 G 17 mph\nUpdated: 03:20z"
 End:
 
 Object: 43.02333, -98.90417
