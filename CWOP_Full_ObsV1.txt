@@ -6,16 +6,16 @@ IconFile: 1, 64, 61, 32, 32, "https://raw.githubusercontent.com/marsonnen17-ui/N
 
 Object: 41.66283, -103.09667
   Color: 255 255 255
-  Text: -14, 12, 1, "27"
+  Text: -14, 12, 1, "26"
   Color: 255 255 255
-  Text: -14, -12, 1, "23"
+  Text: -14, -12, 1, "22"
   Color: 255 255 255
   Text: 14, 12, 1, "84"
   Color: 255 255 100
   Text: 14, -12, 1, "4"
   Color: 255 255 255
-  Icon: 0, 0, 277, 1, 2, "CW2360 Bridgeport\nT: 27.0F / D: 22.75F / RH: 84.0%\nWind: 2 G 4 mph\nUpdated: 07:15z"
-  Icon: 0, 0, 277, 1, 2, "CW2360 Bridgeport\nT: 27.0F / D: 22.75F / RH: 84.0%\nWind: 2 G 4 mph\nUpdated: 07:15z"
+  Icon: 0, 0, 278, 1, 2, "CW2360 Bridgeport\nT: 26.0F / D: 21.78F / RH: 84.0%\nWind: 2 G 4 mph\nUpdated: 07:30z"
+  Icon: 0, 0, 278, 1, 2, "CW2360 Bridgeport\nT: 26.0F / D: 21.78F / RH: 84.0%\nWind: 2 G 4 mph\nUpdated: 07:30z"
 End:
 
 Object: 42.24233, -98.2425
@@ -26,10 +26,10 @@ Object: 42.24233, -98.2425
   Color: 255 255 255
   Text: 14, 12, 1, "87"
   Color: 255 255 100
-  Text: 14, -12, 1, "11"
+  Text: 14, -12, 1, "12"
   Color: 255 255 255
-  Icon: 0, 0, 308, 1, 2, "CW9774 Ewing\nT: 32.0F / D: 28.53F / RH: 87.0%\nWind: 5 G 11 mph\nUpdated: 07:25z"
-  Icon: 0, 0, 308, 1, 3, "CW9774 Ewing\nT: 32.0F / D: 28.53F / RH: 87.0%\nWind: 5 G 11 mph\nUpdated: 07:25z"
+  Icon: 0, 0, 317, 1, 2, "CW9774 Ewing\nT: 32.0F / D: 28.53F / RH: 87.0%\nWind: 5 G 12 mph\nUpdated: 07:30z"
+  Icon: 0, 0, 317, 1, 3, "CW9774 Ewing\nT: 32.0F / D: 28.53F / RH: 87.0%\nWind: 5 G 12 mph\nUpdated: 07:30z"
 End:
 
 Object: 42.73567, -99.738
@@ -40,10 +40,10 @@ Object: 42.73567, -99.738
   Color: 255 255 255
   Text: 14, 12, 1, "85"
   Color: 255 255 100
-  Text: 14, -12, 1, "3"
+  Text: 14, -12, 1, "4"
   Color: 255 255 255
-  Icon: 0, 0, 292, 1, 2, "DW4989 Custer\nT: 29.0F / D: 25.0F / RH: 85.0%\nWind: 1 G 3 mph\nUpdated: 07:15z"
-  Icon: 0, 0, 292, 1, 2, "DW4989 Custer\nT: 29.0F / D: 25.0F / RH: 85.0%\nWind: 1 G 3 mph\nUpdated: 07:15z"
+  Icon: 0, 0, 0, 1, 2, "DW4989 Custer\nT: 29.0F / D: 25.0F / RH: 85.0%\nWind: 0 G 4 mph\nUpdated: 07:30z"
+  Icon: 0, 0, 0, 1, 2, "DW4989 Custer\nT: 29.0F / D: 25.0F / RH: 85.0%\nWind: 0 G 4 mph\nUpdated: 07:30z"
 End:
 
 Object: 42.88333, -100.54083
@@ -84,36 +84,36 @@ Object: 41.19017, -100.74950
   Color: 255 255 100
   Text: 14, -12, 1, "10"
   Color: 255 255 255
-  Icon: 0, 0, 273, 1, 2, "EW7235 North Platte\nT: 30.0F / D: 25.99F / RH: 85.0%\nWind: 6 G 10 mph\nUpdated: 07:25z"
-  Icon: 0, 0, 273, 1, 3, "EW7235 North Platte\nT: 30.0F / D: 25.99F / RH: 85.0%\nWind: 6 G 10 mph\nUpdated: 07:25z"
+  Icon: 0, 0, 269, 1, 2, "EW7235 North Platte\nT: 30.0F / D: 25.99F / RH: 85.0%\nWind: 7 G 10 mph\nUpdated: 07:30z"
+  Icon: 0, 0, 269, 1, 3, "EW7235 North Platte\nT: 30.0F / D: 25.99F / RH: 85.0%\nWind: 7 G 10 mph\nUpdated: 07:30z"
 End:
 
 Object: 43.02333, -98.90417
   Color: 255 255 255
-  Text: -14, 12, 1, "30"
+  Text: -14, 12, 1, "29"
   Color: 255 255 255
-  Text: -14, -12, 1, "25"
+  Text: -14, -12, 1, "24"
   Color: 255 255 255
   Text: 14, 12, 1, "83"
   Color: 255 255 100
-  Text: 14, -12, 1, "7"
+  Text: 14, -12, 1, "9"
   Color: 255 255 255
-  Icon: 0, 0, 275, 1, 2, "EW7290 Fairfax\nT: 30.0F / D: 25.39F / RH: 83.0%\nWind: 4 G 7 mph\nUpdated: 07:16z"
-  Icon: 0, 0, 275, 1, 2, "EW7290 Fairfax\nT: 30.0F / D: 25.39F / RH: 83.0%\nWind: 4 G 7 mph\nUpdated: 07:16z"
+  Icon: 0, 0, 271, 1, 2, "EW7290 Fairfax\nT: 29.0F / D: 24.42F / RH: 83.0%\nWind: 4 G 9 mph\nUpdated: 07:30z"
+  Icon: 0, 0, 271, 1, 2, "EW7290 Fairfax\nT: 29.0F / D: 24.42F / RH: 83.0%\nWind: 4 G 9 mph\nUpdated: 07:30z"
 End:
 
 Object: 41.19367, -101.49433
   Color: 255 255 255
-  Text: -14, 12, 1, "27"
+  Text: -14, 12, 1, "26"
   Color: 255 255 255
-  Text: -14, -12, 1, "22"
+  Text: -14, -12, 1, "21"
   Color: 255 255 255
   Text: 14, 12, 1, "80"
   Color: 255 255 100
   Text: 14, -12, 1, "0"
   Color: 255 255 255
-  Icon: 0, 0, 360, 1, 2, "EW7246 Keystone\nT: 27.0F / D: 21.58F / RH: 80.0%\nWind: 0 G 0 mph\nUpdated: 07:15z"
-  Icon: 0, 0, 360, 1, 2, "EW7246 Keystone\nT: 27.0F / D: 21.58F / RH: 80.0%\nWind: 0 G 0 mph\nUpdated: 07:15z"
+  Icon: 0, 0, 360, 1, 2, "EW7246 Keystone\nT: 26.0F / D: 20.61F / RH: 80.0%\nWind: 0 G 0 mph\nUpdated: 07:30z"
+  Icon: 0, 0, 360, 1, 2, "EW7246 Keystone\nT: 26.0F / D: 20.61F / RH: 80.0%\nWind: 0 G 0 mph\nUpdated: 07:30z"
 End:
 
 Object: 41.80850, -99.76483
@@ -122,11 +122,11 @@ Object: 41.80850, -99.76483
   Color: 255 255 255
   Text: -14, -12, 1, "24"
   Color: 255 255 255
-  Text: 14, 12, 1, "84"
+  Text: 14, 12, 1, "85"
   Color: 255 255 100
-  Text: 14, -12, 1, "5"
+  Text: 14, -12, 1, "6"
   Color: 255 255 255
-  Icon: 0, 0, 279, 1, 2, "GW4507 ANSELMO\nT: 28.0F / D: 23.74F / RH: 84.0%\nWind: 3 G 5 mph\nUpdated: 07:15z"
-  Icon: 0, 0, 279, 1, 2, "GW4507 ANSELMO\nT: 28.0F / D: 23.74F / RH: 84.0%\nWind: 3 G 5 mph\nUpdated: 07:15z"
+  Icon: 0, 0, 315, 1, 2, "GW4507 ANSELMO\nT: 28.0F / D: 24.03F / RH: 85.0%\nWind: 3 G 6 mph\nUpdated: 07:30z"
+  Icon: 0, 0, 315, 1, 2, "GW4507 ANSELMO\nT: 28.0F / D: 24.03F / RH: 85.0%\nWind: 3 G 6 mph\nUpdated: 07:30z"
 End:
 
