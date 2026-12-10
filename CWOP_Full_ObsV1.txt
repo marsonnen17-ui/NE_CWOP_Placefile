@@ -24,12 +24,12 @@ Object: 42.24233, -98.2425
   Color: 255 255 255
   Text: -14, -12, 1, "33"
   Color: 255 255 255
-  Text: 14, 12, 1, "86"
+  Text: 14, 12, 1, "87"
   Color: 255 255 100
   Text: 14, -12, 1, "19"
   Color: 255 255 255
-  Icon: 0, 0, 329, 1, 2, "CW9774 Ewing\nT: 37.0F / D: 33.15F / RH: 86.0%\nWind: 12 G 19 mph\nUpdated: 03:05z"
-  Icon: 0, 0, 329, 1, 4, "CW9774 Ewing\nT: 37.0F / D: 33.15F / RH: 86.0%\nWind: 12 G 19 mph\nUpdated: 03:05z"
+  Icon: 0, 0, 348, 1, 2, "CW9774 Ewing\nT: 37.0F / D: 33.44F / RH: 87.0%\nWind: 12 G 19 mph\nUpdated: 03:10z"
+  Icon: 0, 0, 348, 1, 4, "CW9774 Ewing\nT: 37.0F / D: 33.44F / RH: 87.0%\nWind: 12 G 19 mph\nUpdated: 03:10z"
 End:
 
 Object: 42.73567, -99.738
@@ -56,8 +56,8 @@ Object: 42.88333, -100.54083
   Color: 255 255 100
   Text: 14, -12, 1, "19"
   Color: 255 255 255
-  Icon: 0, 0, 329, 1, 2, "EW3958 Valentine\nT: 35.0F / D: 26.44F / RH: 71.0%\nWind: 15 G 19 mph\nUpdated: 03:00z"
-  Icon: 0, 0, 329, 1, 4, "EW3958 Valentine\nT: 35.0F / D: 26.44F / RH: 71.0%\nWind: 15 G 19 mph\nUpdated: 03:00z"
+  Icon: 0, 0, 326, 1, 2, "EW3958 Valentine\nT: 35.0F / D: 26.44F / RH: 71.0%\nWind: 15 G 19 mph\nUpdated: 03:10z"
+  Icon: 0, 0, 326, 1, 4, "EW3958 Valentine\nT: 35.0F / D: 26.44F / RH: 71.0%\nWind: 15 G 19 mph\nUpdated: 03:10z"
 End:
 
 Object: 41.20467, -100.93217
@@ -82,10 +82,10 @@ Object: 41.19017, -100.74950
   Color: 255 255 255
   Text: 14, 12, 1, "82"
   Color: 255 255 100
-  Text: 14, -12, 1, "17"
+  Text: 14, -12, 1, "15"
   Color: 255 255 255
-  Icon: 0, 0, 309, 1, 2, "EW7235 North Platte\nT: 35.0F / D: 30.0F / RH: 82.0%\nWind: 12 G 17 mph\nUpdated: 03:05z"
-  Icon: 0, 0, 309, 1, 4, "EW7235 North Platte\nT: 35.0F / D: 30.0F / RH: 82.0%\nWind: 12 G 17 mph\nUpdated: 03:05z"
+  Icon: 0, 0, 307, 1, 2, "EW7235 North Platte\nT: 35.0F / D: 30.0F / RH: 82.0%\nWind: 12 G 15 mph\nUpdated: 03:10z"
+  Icon: 0, 0, 307, 1, 4, "EW7235 North Platte\nT: 35.0F / D: 30.0F / RH: 82.0%\nWind: 12 G 15 mph\nUpdated: 03:10z"
 End:
 
 Object: 43.02333, -98.90417
