@@ -24,12 +24,12 @@ Object: 42.24233, -98.2425
   Color: 255 255 255
   Text: -14, -12, 1, "27"
   Color: 255 255 255
-  Text: 14, 12, 1, "87"
+  Text: 14, 12, 1, "88"
   Color: 255 255 100
   Text: 14, -12, 1, "0"
   Color: 255 255 255
-  Icon: 0, 0, 0, 1, 2, "CW9774 Ewing\nT: 30.0F / D: 26.55F / RH: 87.0%\nWind: 0 G 0 mph\nUpdated: 10:00z"
-  Icon: 0, 0, 0, 1, 2, "CW9774 Ewing\nT: 30.0F / D: 26.55F / RH: 87.0%\nWind: 0 G 0 mph\nUpdated: 10:00z"
+  Icon: 0, 0, 0, 1, 2, "CW9774 Ewing\nT: 30.0F / D: 26.83F / RH: 88.0%\nWind: 0 G 0 mph\nUpdated: 10:05z"
+  Icon: 0, 0, 0, 1, 2, "CW9774 Ewing\nT: 30.0F / D: 26.83F / RH: 88.0%\nWind: 0 G 0 mph\nUpdated: 10:05z"
 End:
 
 Object: 42.73567, -99.738
@@ -54,10 +54,10 @@ Object: 42.88333, -100.54083
   Color: 255 255 255
   Text: 14, 12, 1, "81"
   Color: 255 255 100
-  Text: 14, -12, 1, "7"
+  Text: 14, -12, 1, "4"
   Color: 255 255 255
-  Icon: 0, 0, 262, 1, 2, "EW3958 Valentine\nT: 34.0F / D: 28.71F / RH: 81.0%\nWind: 4 G 7 mph\nUpdated: 10:00z"
-  Icon: 0, 0, 262, 1, 2, "EW3958 Valentine\nT: 34.0F / D: 28.71F / RH: 81.0%\nWind: 4 G 7 mph\nUpdated: 10:00z"
+  Icon: 0, 0, 261, 1, 2, "EW3958 Valentine\nT: 34.0F / D: 28.71F / RH: 81.0%\nWind: 3 G 4 mph\nUpdated: 10:05z"
+  Icon: 0, 0, 261, 1, 2, "EW3958 Valentine\nT: 34.0F / D: 28.71F / RH: 81.0%\nWind: 3 G 4 mph\nUpdated: 10:05z"
 End:
 
 Object: 41.20467, -100.93217
@@ -82,10 +82,10 @@ Object: 41.19017, -100.74950
   Color: 255 255 255
   Text: 14, 12, 1, "85"
   Color: 255 255 100
-  Text: 14, -12, 1, "6"
+  Text: 14, -12, 1, "5"
   Color: 255 255 255
-  Icon: 0, 0, 270, 1, 2, "EW7235 North Platte\nT: 32.0F / D: 27.95F / RH: 85.0%\nWind: 4 G 6 mph\nUpdated: 10:00z"
-  Icon: 0, 0, 270, 1, 2, "EW7235 North Platte\nT: 32.0F / D: 27.95F / RH: 85.0%\nWind: 4 G 6 mph\nUpdated: 10:00z"
+  Icon: 0, 0, 270, 1, 2, "EW7235 North Platte\nT: 32.0F / D: 27.95F / RH: 85.0%\nWind: 4 G 5 mph\nUpdated: 10:05z"
+  Icon: 0, 0, 270, 1, 2, "EW7235 North Platte\nT: 32.0F / D: 27.95F / RH: 85.0%\nWind: 4 G 5 mph\nUpdated: 10:05z"
 End:
 
 Object: 43.02333, -98.90417
