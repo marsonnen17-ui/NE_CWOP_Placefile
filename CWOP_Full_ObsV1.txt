@@ -22,14 +22,14 @@ Object: 42.24233, -98.2425
   Color: 255 255 255
   Text: -14, 12, 1, "65"
   Color: 255 255 255
-  Text: -14, -12, 1, "41"
+  Text: -14, -12, 1, "40"
   Color: 255 255 255
-  Text: 14, 12, 1, "41"
+  Text: 14, 12, 1, "40"
   Color: 255 255 100
-  Text: 14, -12, 1, "15"
+  Text: 14, -12, 1, "21"
   Color: 255 255 255
-  Icon: 0, 0, 189, 1, 2, "CW9774 Ewing\nT: 65.0F / D: 40.6F / RH: 41.0%\nWind: 11 G 15 mph\nUpdated: 20:15z"
-  Icon: 0, 0, 189, 1, 4, "CW9774 Ewing\nT: 65.0F / D: 40.6F / RH: 41.0%\nWind: 11 G 15 mph\nUpdated: 20:15z"
+  Icon: 0, 0, 212, 1, 2, "CW9774 Ewing\nT: 65.0F / D: 39.97F / RH: 40.0%\nWind: 13 G 21 mph\nUpdated: 20:25z"
+  Icon: 0, 0, 212, 1, 4, "CW9774 Ewing\nT: 65.0F / D: 39.97F / RH: 40.0%\nWind: 13 G 21 mph\nUpdated: 20:25z"
 End:
 
 Object: 42.73567, -99.738
