@@ -56,8 +56,8 @@ Object: 42.88333, -100.54083
   Color: 255 255 100
   Text: 14, -12, 1, "38"
   Color: 255 255 255
-  Icon: 0, 0, 280, 1, 2, "EW3958 Valentine\nT: 63.0F / D: 26.49F / RH: 25.0%\nWind: 26 G 38 mph\nUpdated: 20:15z"
-  Icon: 0, 0, 280, 1, 6, "EW3958 Valentine\nT: 63.0F / D: 26.49F / RH: 25.0%\nWind: 26 G 38 mph\nUpdated: 20:15z"
+  Icon: 0, 0, 285, 1, 2, "EW3958 Valentine\nT: 63.0F / D: 26.49F / RH: 25.0%\nWind: 24 G 38 mph\nUpdated: 20:20z"
+  Icon: 0, 0, 285, 1, 6, "EW3958 Valentine\nT: 63.0F / D: 26.49F / RH: 25.0%\nWind: 24 G 38 mph\nUpdated: 20:20z"
 End:
 
 Object: 41.20467, -100.93217
