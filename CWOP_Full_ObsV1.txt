@@ -28,8 +28,8 @@ Object: 42.24233, -98.2425
   Color: 255 255 100
   Text: 14, -12, 1, "20"
   Color: 255 255 255
-  Icon: 0, 0, 279, 1, 2, "CW9774 Ewing\nT: 34.0F / D: 26.82F / RH: 75.0%\nWind: 11 G 20 mph\nUpdated: 19:50z"
-  Icon: 0, 0, 279, 1, 4, "CW9774 Ewing\nT: 34.0F / D: 26.82F / RH: 75.0%\nWind: 11 G 20 mph\nUpdated: 19:50z"
+  Icon: 0, 0, 309, 1, 2, "CW9774 Ewing\nT: 34.0F / D: 26.82F / RH: 75.0%\nWind: 11 G 20 mph\nUpdated: 19:55z"
+  Icon: 0, 0, 309, 1, 4, "CW9774 Ewing\nT: 34.0F / D: 26.82F / RH: 75.0%\nWind: 11 G 20 mph\nUpdated: 19:55z"
 End:
 
 Object: 42.73567, -99.738
