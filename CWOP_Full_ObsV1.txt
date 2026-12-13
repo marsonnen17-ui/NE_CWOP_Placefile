@@ -28,8 +28,8 @@ Object: 42.24233, -98.2425
   Color: 255 255 100
   Text: 14, -12, 1, "10"
   Color: 255 255 255
-  Icon: 0, 0, 268, 1, 2, "CW9774 Ewing\nT: 24.0F / D: 18.05F / RH: 78.0%\nWind: 4 G 10 mph\nUpdated: 08:00z"
-  Icon: 0, 0, 268, 1, 2, "CW9774 Ewing\nT: 24.0F / D: 18.05F / RH: 78.0%\nWind: 4 G 10 mph\nUpdated: 08:00z"
+  Icon: 0, 0, 262, 1, 2, "CW9774 Ewing\nT: 24.0F / D: 18.05F / RH: 78.0%\nWind: 4 G 10 mph\nUpdated: 08:10z"
+  Icon: 0, 0, 262, 1, 2, "CW9774 Ewing\nT: 24.0F / D: 18.05F / RH: 78.0%\nWind: 4 G 10 mph\nUpdated: 08:10z"
 End:
 
 Object: 42.73567, -99.738
@@ -48,16 +48,16 @@ End:
 
 Object: 42.88333, -100.54083
   Color: 255 255 255
-  Text: -14, 12, 1, "23"
+  Text: -14, 12, 1, "22"
   Color: 255 255 255
   Text: -14, -12, 1, "13"
   Color: 255 255 255
-  Text: 14, 12, 1, "65"
+  Text: 14, 12, 1, "68"
   Color: 255 255 100
-  Text: 14, -12, 1, "18"
+  Text: 14, -12, 1, "15"
   Color: 255 255 255
-  Icon: 0, 0, 301, 1, 2, "EW3958 Valentine\nT: 23.0F / D: 12.85F / RH: 65.0%\nWind: 14 G 18 mph\nUpdated: 08:00z"
-  Icon: 0, 0, 301, 1, 4, "EW3958 Valentine\nT: 23.0F / D: 12.85F / RH: 65.0%\nWind: 14 G 18 mph\nUpdated: 08:00z"
+  Icon: 0, 0, 295, 1, 2, "EW3958 Valentine\nT: 22.0F / D: 12.94F / RH: 68.0%\nWind: 12 G 15 mph\nUpdated: 08:10z"
+  Icon: 0, 0, 295, 1, 4, "EW3958 Valentine\nT: 22.0F / D: 12.94F / RH: 68.0%\nWind: 12 G 15 mph\nUpdated: 08:10z"
 End:
 
 Object: 41.19017, -100.74950
@@ -80,12 +80,12 @@ Object: 43.02333, -98.90417
   Color: 255 255 255
   Text: -14, -12, 1, "14"
   Color: 255 255 255
-  Text: 14, 12, 1, "63"
+  Text: 14, 12, 1, "62"
   Color: 255 255 100
-  Text: 14, -12, 1, "12"
+  Text: 14, -12, 1, "15"
   Color: 255 255 255
-  Icon: 0, 0, 298, 1, 2, "EW7290 Fairfax\nT: 25.0F / D: 14.04F / RH: 63.0%\nWind: 5 G 12 mph\nUpdated: 07:45z"
-  Icon: 0, 0, 298, 1, 3, "EW7290 Fairfax\nT: 25.0F / D: 14.04F / RH: 63.0%\nWind: 5 G 12 mph\nUpdated: 07:45z"
+  Icon: 0, 0, 313, 1, 2, "EW7290 Fairfax\nT: 25.0F / D: 13.68F / RH: 62.0%\nWind: 9 G 15 mph\nUpdated: 08:01z"
+  Icon: 0, 0, 313, 1, 3, "EW7290 Fairfax\nT: 25.0F / D: 13.68F / RH: 62.0%\nWind: 9 G 15 mph\nUpdated: 08:01z"
 End:
 
 Object: 41.19367, -101.49433
