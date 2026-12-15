@@ -28,8 +28,8 @@ Object: 42.24233, -98.2425
   Color: 255 255 100
   Text: 14, -12, 1, "5"
   Color: 255 255 255
-  Icon: 0, 0, 152, 1, 2, "CW9774 Ewing\nT: 26.0F / D: 22.06F / RH: 85.0%\nWind: 1 G 5 mph\nUpdated: 17:30z"
-  Icon: 0, 0, 152, 1, 2, "CW9774 Ewing\nT: 26.0F / D: 22.06F / RH: 85.0%\nWind: 1 G 5 mph\nUpdated: 17:30z"
+  Icon: 0, 0, 169, 1, 2, "CW9774 Ewing\nT: 26.0F / D: 22.06F / RH: 85.0%\nWind: 1 G 5 mph\nUpdated: 17:35z"
+  Icon: 0, 0, 169, 1, 2, "CW9774 Ewing\nT: 26.0F / D: 22.06F / RH: 85.0%\nWind: 1 G 5 mph\nUpdated: 17:35z"
 End:
 
 Object: 42.73567, -99.738
@@ -48,16 +48,16 @@ End:
 
 Object: 42.88333, -100.54083
   Color: 255 255 255
-  Text: -14, 12, 1, "30"
+  Text: -14, 12, 1, "32"
   Color: 255 255 255
-  Text: -14, -12, 1, "21"
+  Text: -14, -12, 1, "23"
   Color: 255 255 255
-  Text: 14, 12, 1, "70"
+  Text: 14, 12, 1, "69"
   Color: 255 255 100
-  Text: 14, -12, 1, "7"
+  Text: 14, -12, 1, "9"
   Color: 255 255 255
-  Icon: 0, 0, 148, 1, 2, "EW3958 Valentine\nT: 30.0F / D: 21.29F / RH: 70.0%\nWind: 3 G 7 mph\nUpdated: 17:25z"
-  Icon: 0, 0, 148, 1, 2, "EW3958 Valentine\nT: 30.0F / D: 21.29F / RH: 70.0%\nWind: 3 G 7 mph\nUpdated: 17:25z"
+  Icon: 0, 0, 164, 1, 2, "EW3958 Valentine\nT: 32.0F / D: 22.86F / RH: 69.0%\nWind: 4 G 9 mph\nUpdated: 17:35z"
+  Icon: 0, 0, 164, 1, 2, "EW3958 Valentine\nT: 32.0F / D: 22.86F / RH: 69.0%\nWind: 4 G 9 mph\nUpdated: 17:35z"
 End:
 
 Object: 41.19017, -100.74950
@@ -70,8 +70,8 @@ Object: 41.19017, -100.74950
   Color: 255 255 100
   Text: 14, -12, 1, "4"
   Color: 255 255 255
-  Icon: 0, 0, 211, 1, 2, "EW7235 North Platte\nT: 27.0F / D: 23.32F / RH: 86.0%\nWind: 2 G 4 mph\nUpdated: 17:30z"
-  Icon: 0, 0, 211, 1, 2, "EW7235 North Platte\nT: 27.0F / D: 23.32F / RH: 86.0%\nWind: 2 G 4 mph\nUpdated: 17:30z"
+  Icon: 0, 0, 150, 1, 2, "EW7235 North Platte\nT: 27.0F / D: 23.32F / RH: 86.0%\nWind: 1 G 4 mph\nUpdated: 17:35z"
+  Icon: 0, 0, 150, 1, 2, "EW7235 North Platte\nT: 27.0F / D: 23.32F / RH: 86.0%\nWind: 1 G 4 mph\nUpdated: 17:35z"
 End:
 
 Object: 43.02333, -98.90417
