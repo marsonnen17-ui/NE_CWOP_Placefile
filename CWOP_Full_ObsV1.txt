@@ -26,10 +26,10 @@ Object: 42.24233, -98.2425
   Color: 255 255 255
   Text: 14, 12, 1, "87"
   Color: 255 255 100
-  Text: 14, -12, 1, "2"
+  Text: 14, -12, 1, "0"
   Color: 255 255 255
-  Icon: 0, 0, 0, 1, 2, "CW9774 Ewing\nT: 18.0F / D: 14.74F / RH: 87.0%\nWind: 0 G 2 mph\nUpdated: 13:30z"
-  Icon: 0, 0, 0, 1, 2, "CW9774 Ewing\nT: 18.0F / D: 14.74F / RH: 87.0%\nWind: 0 G 2 mph\nUpdated: 13:30z"
+  Icon: 0, 0, 0, 1, 2, "CW9774 Ewing\nT: 18.0F / D: 14.74F / RH: 87.0%\nWind: 0 G 0 mph\nUpdated: 13:35z"
+  Icon: 0, 0, 0, 1, 2, "CW9774 Ewing\nT: 18.0F / D: 14.74F / RH: 87.0%\nWind: 0 G 0 mph\nUpdated: 13:35z"
 End:
 
 Object: 42.73567, -99.738
@@ -52,12 +52,12 @@ Object: 42.88333, -100.54083
   Color: 255 255 255
   Text: -14, -12, 1, "13"
   Color: 255 255 255
-  Text: 14, 12, 1, "86"
+  Text: 14, 12, 1, "87"
   Color: 255 255 100
   Text: 14, -12, 1, "4"
   Color: 255 255 255
-  Icon: 0, 0, 248, 1, 2, "EW3958 Valentine\nT: 16.0F / D: 12.51F / RH: 86.0%\nWind: 3 G 4 mph\nUpdated: 13:30z"
-  Icon: 0, 0, 248, 1, 2, "EW3958 Valentine\nT: 16.0F / D: 12.51F / RH: 86.0%\nWind: 3 G 4 mph\nUpdated: 13:30z"
+  Icon: 0, 0, 243, 1, 2, "EW3958 Valentine\nT: 16.0F / D: 12.78F / RH: 87.0%\nWind: 2 G 4 mph\nUpdated: 13:35z"
+  Icon: 0, 0, 243, 1, 2, "EW3958 Valentine\nT: 16.0F / D: 12.78F / RH: 87.0%\nWind: 2 G 4 mph\nUpdated: 13:35z"
 End:
 
 Object: 41.19017, -100.74950
@@ -66,12 +66,12 @@ Object: 41.19017, -100.74950
   Color: 255 255 255
   Text: -14, -12, 1, "15"
   Color: 255 255 255
-  Text: 14, 12, 1, "88"
+  Text: 14, 12, 1, "87"
   Color: 255 255 100
   Text: 14, -12, 1, "4"
   Color: 255 255 255
-  Icon: 0, 0, 312, 1, 2, "EW7235 North Platte\nT: 18.0F / D: 15.01F / RH: 88.0%\nWind: 2 G 4 mph\nUpdated: 13:30z"
-  Icon: 0, 0, 312, 1, 2, "EW7235 North Platte\nT: 18.0F / D: 15.01F / RH: 88.0%\nWind: 2 G 4 mph\nUpdated: 13:30z"
+  Icon: 0, 0, 295, 1, 2, "EW7235 North Platte\nT: 18.0F / D: 14.74F / RH: 87.0%\nWind: 2 G 4 mph\nUpdated: 13:35z"
+  Icon: 0, 0, 295, 1, 2, "EW7235 North Platte\nT: 18.0F / D: 14.74F / RH: 87.0%\nWind: 2 G 4 mph\nUpdated: 13:35z"
 End:
 
 Object: 43.02333, -98.90417
