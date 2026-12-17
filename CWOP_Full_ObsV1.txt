@@ -28,8 +28,8 @@ Object: 42.24233, -98.2425
   Color: 255 255 100
   Text: 14, -12, 1, "5"
   Color: 255 255 255
-  Icon: 0, 0, 265, 1, 2, "CW9774 Ewing\nT: 23.0F / D: 17.98F / RH: 81.0%\nWind: 3 G 5 mph\nUpdated: 08:20z"
-  Icon: 0, 0, 265, 1, 2, "CW9774 Ewing\nT: 23.0F / D: 17.98F / RH: 81.0%\nWind: 3 G 5 mph\nUpdated: 08:20z"
+  Icon: 0, 0, 257, 1, 2, "CW9774 Ewing\nT: 23.0F / D: 17.98F / RH: 81.0%\nWind: 3 G 5 mph\nUpdated: 08:25z"
+  Icon: 0, 0, 257, 1, 2, "CW9774 Ewing\nT: 23.0F / D: 17.98F / RH: 81.0%\nWind: 3 G 5 mph\nUpdated: 08:25z"
 End:
 
 Object: 42.73567, -99.738
@@ -52,26 +52,26 @@ Object: 42.88333, -100.54083
   Color: 255 255 255
   Text: -14, -12, 1, "16"
   Color: 255 255 255
-  Text: 14, 12, 1, "84"
+  Text: 14, 12, 1, "83"
   Color: 255 255 100
   Text: 14, -12, 1, "6"
   Color: 255 255 255
-  Icon: 0, 0, 270, 1, 2, "EW3958 Valentine\nT: 20.0F / D: 15.89F / RH: 84.0%\nWind: 3 G 6 mph\nUpdated: 08:20z"
-  Icon: 0, 0, 270, 1, 2, "EW3958 Valentine\nT: 20.0F / D: 15.89F / RH: 84.0%\nWind: 3 G 6 mph\nUpdated: 08:20z"
+  Icon: 0, 0, 264, 1, 2, "EW3958 Valentine\nT: 20.0F / D: 15.6F / RH: 83.0%\nWind: 3 G 6 mph\nUpdated: 08:25z"
+  Icon: 0, 0, 264, 1, 2, "EW3958 Valentine\nT: 20.0F / D: 15.6F / RH: 83.0%\nWind: 3 G 6 mph\nUpdated: 08:25z"
 End:
 
 Object: 41.19017, -100.74950
   Color: 255 255 255
-  Text: -14, 12, 1, "20"
+  Text: -14, 12, 1, "19"
   Color: 255 255 255
   Text: -14, -12, 1, "15"
   Color: 255 255 255
-  Text: 14, 12, 1, "82"
+  Text: 14, 12, 1, "83"
   Color: 255 255 100
-  Text: 14, -12, 1, "5"
+  Text: 14, -12, 1, "6"
   Color: 255 255 255
-  Icon: 0, 0, 224, 1, 2, "EW7235 North Platte\nT: 20.0F / D: 15.33F / RH: 82.0%\nWind: 4 G 5 mph\nUpdated: 08:20z"
-  Icon: 0, 0, 224, 1, 2, "EW7235 North Platte\nT: 20.0F / D: 15.33F / RH: 82.0%\nWind: 4 G 5 mph\nUpdated: 08:20z"
+  Icon: 0, 0, 229, 1, 2, "EW7235 North Platte\nT: 19.0F / D: 14.63F / RH: 83.0%\nWind: 3 G 6 mph\nUpdated: 08:25z"
+  Icon: 0, 0, 229, 1, 2, "EW7235 North Platte\nT: 19.0F / D: 14.63F / RH: 83.0%\nWind: 3 G 6 mph\nUpdated: 08:25z"
 End:
 
 Object: 43.02333, -98.90417
