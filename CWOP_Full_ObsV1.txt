@@ -28,8 +28,8 @@ Object: 42.24233, -98.2425
   Color: 255 255 100
   Text: 14, -12, 1, "9"
   Color: 255 255 255
-  Icon: 0, 0, 159, 1, 2, "CW9774 Ewing\nT: 30.0F / D: 23.27F / RH: 76.0%\nWind: 3 G 9 mph\nUpdated: 01:30z"
-  Icon: 0, 0, 159, 1, 2, "CW9774 Ewing\nT: 30.0F / D: 23.27F / RH: 76.0%\nWind: 3 G 9 mph\nUpdated: 01:30z"
+  Icon: 0, 0, 169, 1, 2, "CW9774 Ewing\nT: 30.0F / D: 23.27F / RH: 76.0%\nWind: 3 G 9 mph\nUpdated: 01:35z"
+  Icon: 0, 0, 169, 1, 2, "CW9774 Ewing\nT: 30.0F / D: 23.27F / RH: 76.0%\nWind: 3 G 9 mph\nUpdated: 01:35z"
 End:
 
 Object: 42.73567, -99.738
@@ -50,14 +50,14 @@ Object: 42.88333, -100.54083
   Color: 255 255 255
   Text: -14, 12, 1, "36"
   Color: 255 255 255
-  Text: -14, -12, 1, "18"
+  Text: -14, -12, 1, "19"
   Color: 255 255 255
-  Text: 14, 12, 1, "48"
+  Text: 14, 12, 1, "50"
   Color: 255 255 100
   Text: 14, -12, 1, "5"
   Color: 255 255 255
-  Icon: 0, 0, 246, 1, 2, "EW3958 Valentine\nT: 36.0F / D: 18.01F / RH: 48.0%\nWind: 4 G 5 mph\nUpdated: 01:25z"
-  Icon: 0, 0, 246, 1, 2, "EW3958 Valentine\nT: 36.0F / D: 18.01F / RH: 48.0%\nWind: 4 G 5 mph\nUpdated: 01:25z"
+  Icon: 0, 0, 246, 1, 2, "EW3958 Valentine\nT: 36.0F / D: 18.97F / RH: 50.0%\nWind: 3 G 5 mph\nUpdated: 01:35z"
+  Icon: 0, 0, 246, 1, 2, "EW3958 Valentine\nT: 36.0F / D: 18.97F / RH: 50.0%\nWind: 3 G 5 mph\nUpdated: 01:35z"
 End:
 
 Object: 41.19017, -100.74950
@@ -68,10 +68,10 @@ Object: 41.19017, -100.74950
   Color: 255 255 255
   Text: 14, 12, 1, "54"
   Color: 255 255 100
-  Text: 14, -12, 1, "4"
+  Text: 14, -12, 1, "2"
   Color: 255 255 255
-  Icon: 0, 0, 0, 1, 2, "EW7235 North Platte\nT: 37.0F / D: 21.72F / RH: 54.0%\nWind: 0 G 4 mph\nUpdated: 01:30z"
-  Icon: 0, 0, 0, 1, 2, "EW7235 North Platte\nT: 37.0F / D: 21.72F / RH: 54.0%\nWind: 0 G 4 mph\nUpdated: 01:30z"
+  Icon: 0, 0, 0, 1, 2, "EW7235 North Platte\nT: 37.0F / D: 21.72F / RH: 54.0%\nWind: 0 G 2 mph\nUpdated: 01:35z"
+  Icon: 0, 0, 0, 1, 2, "EW7235 North Platte\nT: 37.0F / D: 21.72F / RH: 54.0%\nWind: 0 G 2 mph\nUpdated: 01:35z"
 End:
 
 Object: 43.02333, -98.90417
