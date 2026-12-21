@@ -24,12 +24,12 @@ Object: 42.24233, -98.2425
   Color: 255 255 255
   Text: -14, -12, 1, "38"
   Color: 255 255 255
-  Text: 14, 12, 1, "74"
+  Text: 14, 12, 1, "73"
   Color: 255 255 100
   Text: 14, -12, 1, "10"
   Color: 255 255 255
-  Icon: 0, 0, 138, 1, 2, "CW9774 Ewing\nT: 46.0F / D: 38.08F / RH: 74.0%\nWind: 4 G 10 mph\nUpdated: 20:05z"
-  Icon: 0, 0, 138, 1, 2, "CW9774 Ewing\nT: 46.0F / D: 38.08F / RH: 74.0%\nWind: 4 G 10 mph\nUpdated: 20:05z"
+  Icon: 0, 0, 200, 1, 2, "CW9774 Ewing\nT: 46.0F / D: 37.74F / RH: 73.0%\nWind: 4 G 10 mph\nUpdated: 20:10z"
+  Icon: 0, 0, 200, 1, 2, "CW9774 Ewing\nT: 46.0F / D: 37.74F / RH: 73.0%\nWind: 4 G 10 mph\nUpdated: 20:10z"
 End:
 
 Object: 42.73567, -99.738
@@ -54,10 +54,10 @@ Object: 42.88333, -100.54083
   Color: 255 255 255
   Text: 14, 12, 1, "54"
   Color: 255 255 100
-  Text: 14, -12, 1, "6"
+  Text: 14, -12, 1, "11"
   Color: 255 255 255
-  Icon: 0, 0, 90, 1, 2, "EW3958 Valentine\nT: 49.0F / D: 32.92F / RH: 54.0%\nWind: 3 G 6 mph\nUpdated: 20:05z"
-  Icon: 0, 0, 90, 1, 2, "EW3958 Valentine\nT: 49.0F / D: 32.92F / RH: 54.0%\nWind: 3 G 6 mph\nUpdated: 20:05z"
+  Icon: 0, 0, 112, 1, 2, "EW3958 Valentine\nT: 49.0F / D: 32.92F / RH: 54.0%\nWind: 4 G 11 mph\nUpdated: 20:10z"
+  Icon: 0, 0, 112, 1, 2, "EW3958 Valentine\nT: 49.0F / D: 32.92F / RH: 54.0%\nWind: 4 G 11 mph\nUpdated: 20:10z"
 End:
 
 Object: 41.19017, -100.74950
@@ -66,12 +66,12 @@ Object: 41.19017, -100.74950
   Color: 255 255 255
   Text: -14, -12, 1, "36"
   Color: 255 255 255
-  Text: 14, 12, 1, "59"
+  Text: 14, 12, 1, "58"
   Color: 255 255 100
-  Text: 14, -12, 1, "4"
+  Text: 14, -12, 1, "5"
   Color: 255 255 255
-  Icon: 0, 0, 190, 1, 2, "EW7235 North Platte\nT: 50.0F / D: 36.1F / RH: 59.0%\nWind: 3 G 4 mph\nUpdated: 20:05z"
-  Icon: 0, 0, 190, 1, 2, "EW7235 North Platte\nT: 50.0F / D: 36.1F / RH: 59.0%\nWind: 3 G 4 mph\nUpdated: 20:05z"
+  Icon: 0, 0, 190, 1, 2, "EW7235 North Platte\nT: 50.0F / D: 35.67F / RH: 58.0%\nWind: 4 G 5 mph\nUpdated: 20:10z"
+  Icon: 0, 0, 190, 1, 2, "EW7235 North Platte\nT: 50.0F / D: 35.67F / RH: 58.0%\nWind: 4 G 5 mph\nUpdated: 20:10z"
 End:
 
 Object: 43.02333, -98.90417
