@@ -22,14 +22,14 @@ Object: 42.24233, -98.2425
   Color: 255 255 255
   Text: -14, 12, 1, "28"
   Color: 255 255 255
-  Text: -14, -12, 1, "25"
+  Text: -14, -12, 1, "26"
   Color: 255 255 255
-  Text: 14, 12, 1, "90"
+  Text: 14, 12, 1, "91"
   Color: 255 255 100
   Text: 14, -12, 1, "0"
   Color: 255 255 255
-  Icon: 0, 0, 0, 1, 2, "CW9774 Ewing\nT: 28.0F / D: 25.41F / RH: 90.0%\nWind: 0 G 0 mph\nUpdated: 06:15z"
-  Icon: 0, 0, 0, 1, 2, "CW9774 Ewing\nT: 28.0F / D: 25.41F / RH: 90.0%\nWind: 0 G 0 mph\nUpdated: 06:15z"
+  Icon: 0, 0, 0, 1, 2, "CW9774 Ewing\nT: 28.0F / D: 25.68F / RH: 91.0%\nWind: 0 G 0 mph\nUpdated: 06:20z"
+  Icon: 0, 0, 0, 1, 2, "CW9774 Ewing\nT: 28.0F / D: 25.68F / RH: 91.0%\nWind: 0 G 0 mph\nUpdated: 06:20z"
 End:
 
 Object: 42.73567, -99.738
@@ -56,8 +56,8 @@ Object: 42.88333, -100.54083
   Color: 255 255 100
   Text: 14, -12, 1, "7"
   Color: 255 255 255
-  Icon: 0, 0, 103, 1, 2, "EW3958 Valentine\nT: 30.0F / D: 28.2F / RH: 93.0%\nWind: 4 G 7 mph\nUpdated: 06:15z"
-  Icon: 0, 0, 103, 1, 2, "EW3958 Valentine\nT: 30.0F / D: 28.2F / RH: 93.0%\nWind: 4 G 7 mph\nUpdated: 06:15z"
+  Icon: 0, 0, 108, 1, 2, "EW3958 Valentine\nT: 30.0F / D: 28.2F / RH: 93.0%\nWind: 4 G 7 mph\nUpdated: 06:20z"
+  Icon: 0, 0, 108, 1, 2, "EW3958 Valentine\nT: 30.0F / D: 28.2F / RH: 93.0%\nWind: 4 G 7 mph\nUpdated: 06:20z"
 End:
 
 Object: 41.19017, -100.74950
@@ -68,10 +68,10 @@ Object: 41.19017, -100.74950
   Color: 255 255 255
   Text: 14, 12, 1, "83"
   Color: 255 255 100
-  Text: 14, -12, 1, "18"
+  Text: 14, -12, 1, "15"
   Color: 255 255 255
-  Icon: 0, 0, 85, 1, 2, "EW7235 North Platte\nT: 33.0F / D: 28.35F / RH: 83.0%\nWind: 13 G 18 mph\nUpdated: 06:15z"
-  Icon: 0, 0, 85, 1, 4, "EW7235 North Platte\nT: 33.0F / D: 28.35F / RH: 83.0%\nWind: 13 G 18 mph\nUpdated: 06:15z"
+  Icon: 0, 0, 96, 1, 2, "EW7235 North Platte\nT: 33.0F / D: 28.35F / RH: 83.0%\nWind: 13 G 15 mph\nUpdated: 06:20z"
+  Icon: 0, 0, 96, 1, 4, "EW7235 North Platte\nT: 33.0F / D: 28.35F / RH: 83.0%\nWind: 13 G 15 mph\nUpdated: 06:20z"
 End:
 
 Object: 43.02333, -98.90417
