@@ -24,12 +24,12 @@ Object: 42.24233, -98.2425
   Color: 255 255 255
   Text: -14, -12, 1, "30"
   Color: 255 255 255
-  Text: 14, 12, 1, "84"
+  Text: 14, 12, 1, "86"
   Color: 255 255 100
-  Text: 14, -12, 1, "1"
+  Text: 14, -12, 1, "2"
   Color: 255 255 255
-  Icon: 0, 0, 0, 1, 2, "CW9774 Ewing\nT: 34.0F / D: 29.61F / RH: 84.0%\nWind: 0 G 1 mph\nUpdated: 03:15z"
-  Icon: 0, 0, 0, 1, 2, "CW9774 Ewing\nT: 34.0F / D: 29.61F / RH: 84.0%\nWind: 0 G 1 mph\nUpdated: 03:15z"
+  Icon: 0, 0, 179, 1, 2, "CW9774 Ewing\nT: 34.0F / D: 30.2F / RH: 86.0%\nWind: 0 G 2 mph\nUpdated: 03:20z"
+  Icon: 0, 0, 179, 1, 2, "CW9774 Ewing\nT: 34.0F / D: 30.2F / RH: 86.0%\nWind: 0 G 2 mph\nUpdated: 03:20z"
 End:
 
 Object: 42.73567, -99.738
@@ -48,16 +48,16 @@ End:
 
 Object: 42.88333, -100.54083
   Color: 255 255 255
-  Text: -14, 12, 1, "52"
+  Text: -14, 12, 1, "51"
   Color: 255 255 255
   Text: -14, -12, 1, "29"
   Color: 255 255 255
-  Text: 14, 12, 1, "42"
+  Text: 14, 12, 1, "43"
   Color: 255 255 100
   Text: 14, -12, 1, "24"
   Color: 255 255 255
-  Icon: 0, 0, 300, 1, 2, "EW3958 Valentine\nT: 52.0F / D: 29.43F / RH: 42.0%\nWind: 17 G 24 mph\nUpdated: 03:15z"
-  Icon: 0, 0, 300, 1, 5, "EW3958 Valentine\nT: 52.0F / D: 29.43F / RH: 42.0%\nWind: 17 G 24 mph\nUpdated: 03:15z"
+  Icon: 0, 0, 298, 1, 2, "EW3958 Valentine\nT: 51.0F / D: 29.1F / RH: 43.0%\nWind: 17 G 24 mph\nUpdated: 03:20z"
+  Icon: 0, 0, 298, 1, 5, "EW3958 Valentine\nT: 51.0F / D: 29.1F / RH: 43.0%\nWind: 17 G 24 mph\nUpdated: 03:20z"
 End:
 
 Object: 41.19017, -100.74950
@@ -70,8 +70,8 @@ Object: 41.19017, -100.74950
   Color: 255 255 100
   Text: 14, -12, 1, "4"
   Color: 255 255 255
-  Icon: 0, 0, 292, 1, 2, "EW7235 North Platte\nT: 44.0F / D: 30.45F / RH: 59.0%\nWind: 3 G 4 mph\nUpdated: 03:15z"
-  Icon: 0, 0, 292, 1, 2, "EW7235 North Platte\nT: 44.0F / D: 30.45F / RH: 59.0%\nWind: 3 G 4 mph\nUpdated: 03:15z"
+  Icon: 0, 0, 294, 1, 2, "EW7235 North Platte\nT: 44.0F / D: 30.45F / RH: 59.0%\nWind: 1 G 4 mph\nUpdated: 03:20z"
+  Icon: 0, 0, 294, 1, 2, "EW7235 North Platte\nT: 44.0F / D: 30.45F / RH: 59.0%\nWind: 1 G 4 mph\nUpdated: 03:20z"
 End:
 
 Object: 43.02333, -98.90417
