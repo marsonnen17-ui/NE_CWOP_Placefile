@@ -28,8 +28,8 @@ Object: 42.24233, -98.2425
   Color: 255 255 100
   Text: 14, -12, 1, "27"
   Color: 255 255 255
-  Icon: 0, 0, 332, 1, 2, "CW9774 Ewing\nT: 22.0F / D: 12.25F / RH: 66.0%\nWind: 17 G 27 mph\nUpdated: 23:05z"
-  Icon: 0, 0, 332, 1, 5, "CW9774 Ewing\nT: 22.0F / D: 12.25F / RH: 66.0%\nWind: 17 G 27 mph\nUpdated: 23:05z"
+  Icon: 0, 0, 311, 1, 2, "CW9774 Ewing\nT: 22.0F / D: 12.25F / RH: 66.0%\nWind: 15 G 27 mph\nUpdated: 23:10z"
+  Icon: 0, 0, 311, 1, 4, "CW9774 Ewing\nT: 22.0F / D: 12.25F / RH: 66.0%\nWind: 15 G 27 mph\nUpdated: 23:10z"
 End:
 
 Object: 42.73567, -99.738
@@ -54,24 +54,24 @@ Object: 42.88333, -100.54083
   Color: 255 255 255
   Text: 14, 12, 1, "49"
   Color: 255 255 100
-  Text: 14, -12, 1, "35"
+  Text: 14, -12, 1, "33"
   Color: 255 255 255
-  Icon: 0, 0, 335, 1, 2, "EW3958 Valentine\nT: 22.0F / D: 5.58F / RH: 49.0%\nWind: 21 G 35 mph\nUpdated: 23:05z"
-  Icon: 0, 0, 335, 1, 5, "EW3958 Valentine\nT: 22.0F / D: 5.58F / RH: 49.0%\nWind: 21 G 35 mph\nUpdated: 23:05z"
+  Icon: 0, 0, 334, 1, 2, "EW3958 Valentine\nT: 22.0F / D: 5.58F / RH: 49.0%\nWind: 21 G 33 mph\nUpdated: 23:10z"
+  Icon: 0, 0, 334, 1, 5, "EW3958 Valentine\nT: 22.0F / D: 5.58F / RH: 49.0%\nWind: 21 G 33 mph\nUpdated: 23:10z"
 End:
 
 Object: 41.19017, -100.74950
   Color: 255 255 255
   Text: -14, 12, 1, "22"
   Color: 255 255 255
-  Text: -14, -12, 1, "7"
+  Text: -14, -12, 1, "6"
   Color: 255 255 255
-  Text: 14, 12, 1, "52"
+  Text: 14, 12, 1, "51"
   Color: 255 255 100
   Text: 14, -12, 1, "34"
   Color: 255 255 255
-  Icon: 0, 0, 312, 1, 2, "EW7235 North Platte\nT: 22.0F / D: 6.89F / RH: 52.0%\nWind: 24 G 34 mph\nUpdated: 23:05z"
-  Icon: 0, 0, 312, 1, 6, "EW7235 North Platte\nT: 22.0F / D: 6.89F / RH: 52.0%\nWind: 24 G 34 mph\nUpdated: 23:05z"
+  Icon: 0, 0, 321, 1, 2, "EW7235 North Platte\nT: 22.0F / D: 6.46F / RH: 51.0%\nWind: 24 G 34 mph\nUpdated: 23:10z"
+  Icon: 0, 0, 321, 1, 6, "EW7235 North Platte\nT: 22.0F / D: 6.46F / RH: 51.0%\nWind: 24 G 34 mph\nUpdated: 23:10z"
 End:
 
 Object: 43.02333, -98.90417
