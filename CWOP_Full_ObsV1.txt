@@ -24,12 +24,12 @@ Object: 42.24233, -98.2425
   Color: 255 255 255
   Text: -14, -12, 1, "7"
   Color: 255 255 255
-  Text: 14, 12, 1, "54"
+  Text: 14, 12, 1, "55"
   Color: 255 255 100
   Text: 14, -12, 1, "24"
   Color: 255 255 255
-  Icon: 0, 0, 300, 1, 2, "CW9774 Ewing\nT: 21.0F / D: 6.78F / RH: 54.0%\nWind: 14 G 24 mph\nUpdated: 06:05z"
-  Icon: 0, 0, 300, 1, 4, "CW9774 Ewing\nT: 21.0F / D: 6.78F / RH: 54.0%\nWind: 14 G 24 mph\nUpdated: 06:05z"
+  Icon: 0, 0, 298, 1, 2, "CW9774 Ewing\nT: 21.0F / D: 7.2F / RH: 55.0%\nWind: 12 G 24 mph\nUpdated: 06:10z"
+  Icon: 0, 0, 298, 1, 4, "CW9774 Ewing\nT: 21.0F / D: 7.2F / RH: 55.0%\nWind: 12 G 24 mph\nUpdated: 06:10z"
 End:
 
 Object: 42.73567, -99.738
@@ -56,8 +56,8 @@ Object: 42.88333, -100.54083
   Color: 255 255 100
   Text: 14, -12, 1, "24"
   Color: 255 255 255
-  Icon: 0, 0, 304, 1, 2, "EW3958 Valentine\nT: 18.0F / D: 5.94F / RH: 59.0%\nWind: 17 G 24 mph\nUpdated: 06:05z"
-  Icon: 0, 0, 304, 1, 5, "EW3958 Valentine\nT: 18.0F / D: 5.94F / RH: 59.0%\nWind: 17 G 24 mph\nUpdated: 06:05z"
+  Icon: 0, 0, 302, 1, 2, "EW3958 Valentine\nT: 18.0F / D: 5.94F / RH: 59.0%\nWind: 15 G 24 mph\nUpdated: 06:10z"
+  Icon: 0, 0, 302, 1, 4, "EW3958 Valentine\nT: 18.0F / D: 5.94F / RH: 59.0%\nWind: 15 G 24 mph\nUpdated: 06:10z"
 End:
 
 Object: 41.19017, -100.74950
@@ -66,12 +66,12 @@ Object: 41.19017, -100.74950
   Color: 255 255 255
   Text: -14, -12, 1, "6"
   Color: 255 255 255
-  Text: 14, 12, 1, "75"
+  Text: 14, 12, 1, "76"
   Color: 255 255 100
   Text: 14, -12, 1, "12"
   Color: 255 255 255
-  Icon: 0, 0, 272, 1, 2, "EW7235 North Platte\nT: 12.0F / D: 5.52F / RH: 75.0%\nWind: 4 G 12 mph\nUpdated: 06:05z"
-  Icon: 0, 0, 272, 1, 2, "EW7235 North Platte\nT: 12.0F / D: 5.52F / RH: 75.0%\nWind: 4 G 12 mph\nUpdated: 06:05z"
+  Icon: 0, 0, 274, 1, 2, "EW7235 North Platte\nT: 12.0F / D: 5.81F / RH: 76.0%\nWind: 4 G 12 mph\nUpdated: 06:10z"
+  Icon: 0, 0, 274, 1, 2, "EW7235 North Platte\nT: 12.0F / D: 5.81F / RH: 76.0%\nWind: 4 G 12 mph\nUpdated: 06:10z"
 End:
 
 Object: 43.02333, -98.90417
