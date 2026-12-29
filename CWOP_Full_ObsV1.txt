@@ -24,12 +24,12 @@ Object: 42.24233, -98.2425
   Color: 255 255 255
   Text: -14, -12, 1, "16"
   Color: 255 255 255
-  Text: 14, 12, 1, "70"
+  Text: 14, 12, 1, "72"
   Color: 255 255 100
-  Text: 14, -12, 1, "0"
+  Text: 14, -12, 1, "2"
   Color: 255 255 255
-  Icon: 0, 0, 0, 1, 2, "CW9774 Ewing\nT: 24.0F / D: 15.53F / RH: 70.0%\nWind: 0 G 0 mph\nUpdated: 04:00z"
-  Icon: 0, 0, 0, 1, 2, "CW9774 Ewing\nT: 24.0F / D: 15.53F / RH: 70.0%\nWind: 0 G 0 mph\nUpdated: 04:00z"
+  Icon: 0, 0, 229, 1, 2, "CW9774 Ewing\nT: 24.0F / D: 16.18F / RH: 72.0%\nWind: 1 G 2 mph\nUpdated: 04:05z"
+  Icon: 0, 0, 229, 1, 2, "CW9774 Ewing\nT: 24.0F / D: 16.18F / RH: 72.0%\nWind: 1 G 2 mph\nUpdated: 04:05z"
 End:
 
 Object: 42.73567, -99.738
@@ -48,16 +48,16 @@ End:
 
 Object: 42.88333, -100.54083
   Color: 255 255 255
-  Text: -14, 12, 1, "19"
+  Text: -14, 12, 1, "18"
   Color: 255 255 255
-  Text: -14, -12, 1, "12"
+  Text: -14, -12, 1, "11"
   Color: 255 255 255
   Text: 14, 12, 1, "75"
   Color: 255 255 100
-  Text: 14, -12, 1, "5"
+  Text: 14, -12, 1, "4"
   Color: 255 255 255
-  Icon: 0, 0, 276, 1, 2, "EW3958 Valentine\nT: 19.0F / D: 12.29F / RH: 75.0%\nWind: 3 G 5 mph\nUpdated: 04:00z"
-  Icon: 0, 0, 276, 1, 2, "EW3958 Valentine\nT: 19.0F / D: 12.29F / RH: 75.0%\nWind: 3 G 5 mph\nUpdated: 04:00z"
+  Icon: 0, 0, 284, 1, 2, "EW3958 Valentine\nT: 18.0F / D: 11.32F / RH: 75.0%\nWind: 3 G 4 mph\nUpdated: 04:05z"
+  Icon: 0, 0, 284, 1, 2, "EW3958 Valentine\nT: 18.0F / D: 11.32F / RH: 75.0%\nWind: 3 G 4 mph\nUpdated: 04:05z"
 End:
 
 Object: 41.19017, -100.74950
@@ -70,8 +70,8 @@ Object: 41.19017, -100.74950
   Color: 255 255 100
   Text: 14, -12, 1, "1"
   Color: 255 255 255
-  Icon: 0, 0, 0, 1, 2, "EW7235 North Platte\nT: 30.0F / D: 15.62F / RH: 55.0%\nWind: 0 G 1 mph\nUpdated: 04:00z"
-  Icon: 0, 0, 0, 1, 2, "EW7235 North Platte\nT: 30.0F / D: 15.62F / RH: 55.0%\nWind: 0 G 1 mph\nUpdated: 04:00z"
+  Icon: 0, 0, 0, 1, 2, "EW7235 North Platte\nT: 30.0F / D: 15.62F / RH: 55.0%\nWind: 0 G 1 mph\nUpdated: 04:05z"
+  Icon: 0, 0, 0, 1, 2, "EW7235 North Platte\nT: 30.0F / D: 15.62F / RH: 55.0%\nWind: 0 G 1 mph\nUpdated: 04:05z"
 End:
 
 Object: 43.02333, -98.90417
