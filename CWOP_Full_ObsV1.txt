@@ -20,16 +20,16 @@ End:
 
 Object: 42.24233, -98.2425
   Color: 255 255 255
-  Text: -14, 12, 1, "25"
+  Text: -14, 12, 1, "24"
   Color: 255 255 255
-  Text: -14, -12, 1, "23"
+  Text: -14, -12, 1, "21"
   Color: 255 255 255
-  Text: 14, 12, 1, "91"
+  Text: 14, 12, 1, "90"
   Color: 255 255 100
   Text: 14, -12, 1, "4"
   Color: 255 255 255
-  Icon: 0, 0, 165, 1, 2, "CW9774 Ewing\nT: 25.0F / D: 22.71F / RH: 91.0%\nWind: 0 G 4 mph\nUpdated: 12:35z"
-  Icon: 0, 0, 165, 1, 2, "CW9774 Ewing\nT: 25.0F / D: 22.71F / RH: 91.0%\nWind: 0 G 4 mph\nUpdated: 12:35z"
+  Icon: 0, 0, 182, 1, 2, "CW9774 Ewing\nT: 24.0F / D: 21.45F / RH: 90.0%\nWind: 1 G 4 mph\nUpdated: 12:40z"
+  Icon: 0, 0, 182, 1, 2, "CW9774 Ewing\nT: 24.0F / D: 21.45F / RH: 90.0%\nWind: 1 G 4 mph\nUpdated: 12:40z"
 End:
 
 Object: 42.73567, -99.738
@@ -52,26 +52,26 @@ Object: 42.88333, -100.54083
   Color: 255 255 255
   Text: -14, -12, 1, "18"
   Color: 255 255 255
-  Text: 14, 12, 1, "68"
+  Text: 14, 12, 1, "69"
   Color: 255 255 100
   Text: 14, -12, 1, "0"
   Color: 255 255 255
-  Icon: 0, 0, 0, 1, 2, "EW3958 Valentine\nT: 27.0F / D: 17.73F / RH: 68.0%\nWind: 0 G 0 mph\nUpdated: 12:35z"
-  Icon: 0, 0, 0, 1, 2, "EW3958 Valentine\nT: 27.0F / D: 17.73F / RH: 68.0%\nWind: 0 G 0 mph\nUpdated: 12:35z"
+  Icon: 0, 0, 0, 1, 2, "EW3958 Valentine\nT: 27.0F / D: 18.07F / RH: 69.0%\nWind: 0 G 0 mph\nUpdated: 12:40z"
+  Icon: 0, 0, 0, 1, 2, "EW3958 Valentine\nT: 27.0F / D: 18.07F / RH: 69.0%\nWind: 0 G 0 mph\nUpdated: 12:40z"
 End:
 
 Object: 41.19017, -100.74950
   Color: 255 255 255
-  Text: -14, 12, 1, "27"
+  Text: -14, 12, 1, "28"
   Color: 255 255 255
-  Text: -14, -12, 1, "23"
+  Text: -14, -12, 1, "24"
   Color: 255 255 255
   Text: 14, 12, 1, "85"
   Color: 255 255 100
   Text: 14, -12, 1, "1"
   Color: 255 255 255
-  Icon: 0, 0, 0, 1, 2, "EW7235 North Platte\nT: 27.0F / D: 23.04F / RH: 85.0%\nWind: 0 G 1 mph\nUpdated: 12:35z"
-  Icon: 0, 0, 0, 1, 2, "EW7235 North Platte\nT: 27.0F / D: 23.04F / RH: 85.0%\nWind: 0 G 1 mph\nUpdated: 12:35z"
+  Icon: 0, 0, 0, 1, 2, "EW7235 North Platte\nT: 28.0F / D: 24.03F / RH: 85.0%\nWind: 0 G 1 mph\nUpdated: 12:40z"
+  Icon: 0, 0, 0, 1, 2, "EW7235 North Platte\nT: 28.0F / D: 24.03F / RH: 85.0%\nWind: 0 G 1 mph\nUpdated: 12:40z"
 End:
 
 Object: 43.02333, -98.90417
